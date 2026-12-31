@@ -10,6 +10,8 @@ I build free, calculator-heavy tools for students and pet owners. Everything run
 
 **[PawRation](https://pawration.com)** — feeding calculators and breed guides for dog owners, built on a database of 1,675 commercial diets.
 
+**[pet-feeding-math](https://github.com/wqynl/pet-feeding-math)** — the feeding engine behind PawRation, open-sourced. WSAVA energy math for dogs and cats with the edge cases handled (size-dependent adult and senior thresholds, puppies stay puppies, weight loss from ideal weight), plus crate sizing. 29 pure functions, 74 tests, MIT.
+
 ## How I build
 
 - Static sites on Cloudflare, static data in TypeScript files — no servers to run or patch
